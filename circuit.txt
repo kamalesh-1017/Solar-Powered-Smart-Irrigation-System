@@ -1,0 +1,76 @@
+✅ A. DHT11 → Arduino
+
+Your connection
+
+VCC → 5V
+
+GND → GND
+
+DATA → D2
+
+✅ 100% CORRECT
+No changes needed.
+
+✅ B. Soil Moisture Sensor → Arduino
+
+Your connection
+
+VCC → 5V
+
+GND → GND
+
+A0 → A0
+
+✅ CORRECT
+
+📌 Note: Use AO pin, not DO (you already did it right).
+
+✅ C. Voltage Sensor → Arduino
+
+Your connection
+
+VCC → 5V
+
+GND → GND
+
+S → A1
+
+→ Battery +ve
+
+− → Battery −ve
+
+✅ CORRECT
+
+✅ D. Relay & Motor
+
+Your connection
+
+Relay VCC → 5V
+
+Relay GND → GND
+
+Relay IN → D7
+
+Motor + → Relay NO
+
+Battery + → Relay COM
+
+Battery − → Motor −
+
+✅ CORRECT
+
+solar pannel to charge module
+
++ve --> zener diode(IN4007) Anode(Big Part)
+IN4007 Cathode(Small Part) --> Charge module IN+
+-ve --> IN -ve
+
+charge module to Battery
+
+B+ --> Battery +ve
+B- -->Battery -ve
+
+charge module to relay & Motor
+
+OUT +ve --> COM
+OUT -ve --> Motor -ve
